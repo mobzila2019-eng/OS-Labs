@@ -18,9 +18,9 @@ Child2 удаляет повторяющиеся пробелы.
 Команды выполняются в Developer Command Prompt for Visual Studio:
 
 ```cmd
-cl child1.c /Fe:child1.exe
-cl child2.c /Fe:child2.exe
-cl parent.c /Fe:parent.exe
+cl child1.c /Fe:child1.exe /link User32.lib
+cl child2.c /Fe:child2.exe /link User32.lib
+cl parent.c /Fe:parent.exe /link User32.lib
 ```
 
 ## Как запустить
