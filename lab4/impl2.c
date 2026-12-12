@@ -1,5 +1,5 @@
 #define BUILD_DLL
-#include "../Library1/contracts.h"
+#include "contracts.h"
 #include <math.h>
 
 __declspec(dllexport) float cos_derivative(float a, float dx)
