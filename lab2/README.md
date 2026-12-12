@@ -14,8 +14,7 @@
 Используется компилятор MSVC:
 
 ```cmd
-cl /O2 main.c /Fe:lab2.exe
-```
+cl /O2 main.c /Fe:lab2.exe /link User32.lib
 
 ## Как запустить
 
