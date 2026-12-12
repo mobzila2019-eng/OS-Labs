@@ -1,6 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
-#include "../Library1/contracts.h"
+#include "contracts.h"
 
 int main(void)
 {
