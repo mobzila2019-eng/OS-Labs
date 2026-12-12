@@ -15,12 +15,14 @@
 
 ```cmd
 cl /O2 main.c /Fe:lab2.exe /link User32.lib
+```
 
 ## Как запустить
 
 ```cmd
 lab2.exe 1000 5 4
 ```
+
 
 Аргументы программы:
 
